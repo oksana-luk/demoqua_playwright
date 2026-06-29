@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+.github/agents/
+
+# Playwright
+/test-results/
+/playwright-report/
+/playwright/.cache/
+/blob-report/
+.playwright-mcp/
+
+# Auth state (don't commit saved sessions/credentials!)
+.auth/
+
+# Environment variables (don't commit secrets!)
+.env
+.env.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Build output (if any)
+dist/
+build/
+
+downloads/
